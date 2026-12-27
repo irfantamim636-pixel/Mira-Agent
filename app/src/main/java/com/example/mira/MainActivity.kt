@@ -447,7 +447,7 @@ class MainActivity : Activity() {
         }
 
         // The image says "Translate" in this tile. The whole tile is covered and shows "Connectors" instead.
-        val tileBg = GD().apply { setColor(Color.parseColor("#101A4A")); cornerRadius = 18 * dp; setStroke(px(2), Color.parseColor("#2F5BD0")) }
+        val dp = resources.displayMetrics.density; val tileBg = GD().apply { setColor(Color.parseColor("#101A4A")); cornerRadius = 18 * dp; setStroke((2 * dp).toInt(), Color.parseColor("#2F5BD0")) }
         place(0.29f, 0.765f, 0.20f, 0.09f, View(this).apply { background = tileBg })
         place(0.29f, 0.790f, 0.20f, 0.035f, TextView(this).apply {
             text = "Connectors"; textSize = 14f; setTextColor(Color.WHITE); gravity = Gravity.CENTER
