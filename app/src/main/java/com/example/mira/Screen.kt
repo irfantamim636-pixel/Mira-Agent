@@ -89,7 +89,7 @@ class Screen : AccessibilityService() {
     }
 
     private fun removeBubble() {
-        bubble?.let { runCatching { getSystemService(WindowManager::class.java).removeView(it) } }
+        val v = bubble; if (v != null) runCatching { getSystemService(WindowManager::class.java).removeView(v) }
         bubble = null
     }
 
