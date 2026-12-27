@@ -34,7 +34,7 @@ class MainActivity : Activity() {
     private lateinit var tts: TextToSpeech
     private var ready = false
     private var recognizer: SpeechRecognizer? = null
-    private lateinit var status: TextView
+    lateinit var status: TextView
     var pending: (() -> Boolean)? = null
     private var fromWake = false
     private var afterSpeech: (() -> Unit)? = null
